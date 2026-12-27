@@ -120,7 +120,7 @@ A Go CLI that keeps prices current for an 8,800-card Pokémon collection on a 1,
 ## <img src="https://img.shields.io/badge/-F2CDCD?style=flat-square" height="14" alt="" /> Recently shipped
 
 <!-- recently-shipped:start -->
-- **loot-singles-fulfillment** · [feat(024): see a card's image larger](https://github.com/jkhaynes/loot-singles-fulfillment/pull/50) · Dec 26
+- **loot-singles-fulfillment** · [feat(026): show the customer's name with the order number](https://github.com/jkhaynes/loot-singles-fulfillment/pull/54) · Dec 27
 - **claude-deck** · [Move to the shared workflow](https://github.com/jkhaynes/claude-deck/pull/1) · Dec 23
 - **PortfolioWebsite** · [Move to the shared workflow](https://github.com/jkhaynes/PortfolioWebsite/pull/47) · Dec 23
 - **ai-agent-skills** · [Retire phase-done and review-remediation, rework new-project](https://github.com/jkhaynes/ai-agent-skills/pull/14) · Dec 23
